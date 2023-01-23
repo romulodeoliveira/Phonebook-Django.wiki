@@ -31,7 +31,7 @@
 
 <br>
 <div align="center">
-    <img src="./readme-img/img01.png">
+    <img src="https://github.com/romulodeoliveira/Phonebook-Django/blob/main/wiki-img/img01.png">
 </div>
 
 <br>
@@ -44,7 +44,7 @@ Executando o comando acima, você verá uma saída parecida com esta:
 
 <br>
 <div align="center">
-    <img src="./readme-img/img02.png">
+    <img src="https://github.com/romulodeoliveira/Phonebook-Django/blob/main/wiki-img/img02.png">
 </div>
 
 <br>
@@ -63,7 +63,7 @@ O Comando acima cria uma nova estrutura de diretórios:
 
 <br>
 <div align="center">
-    <img src="./readme-img/img03.png">
+    <img src="https://github.com/romulodeoliveira/Phonebook-Django/blob/main/wiki-img/img03.png">
 </div>
 
 É essa estrutura que abrigará o seu aplicativo.
