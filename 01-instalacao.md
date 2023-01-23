@@ -1,4 +1,4 @@
-<h2 align="center" id="topico1">🔷 Instalar/Configurar 🔷</h2>
+<h1 align="center" id="topico1">🔷 Instalar/Configurar 🔷</h1>
 
 <br>
 🔹 Podemos começar a configurar o django criando um ambiente virtual com o seguinte comando:
